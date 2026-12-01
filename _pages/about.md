@@ -52,6 +52,7 @@ Please feel free to contact me by email if you have any questions or are seeking
 
 <div class="projects-container lang-en" data-lang="en">
 <ul class="projects-box">
+<li>[<em>2026.12</em>] 🎉 Two papers have been accepted by AAAI 2027.</li>
 <li>[<em>2026.10</em>] 🏅 I'm honored to receive the 2026 National Scholarship for Doctoral Students (Top 1%).</li>
 <li>[<em>2026.08</em>] 🎉 I'm honored to be selected into Academic Peak "01 Class" Special Program of Northeastern University.</li>
 <li>[<em>2026.07</em>] 🎉 Our paper on repeated padding for sequential recommendation has been accepted by TKDE.</li>
@@ -90,6 +91,7 @@ Please feel free to contact me by email if you have any questions or are seeking
 
 <div class="projects-container lang-zh" data-lang="zh">
 <ul class="projects-box">
+<li>[<em>2026.12</em>] 🎉 两篇论文被 AAAI 2027 接收。</li>
 <li>[<em>2026.10</em>] 🏅 我很荣幸获得2026年研究生国家奖学金（Top 1%）。</li>
 <li>[<em>2026.08</em>] 🎉 我很荣幸入选东北大学学术尖峰“01班”。</li>
 <li>[<em>2026.07</em>] 🎉 我们基于重复填充的序列推荐论文被 TKDE 接收。</li>
@@ -136,6 +138,16 @@ Please feel free to contact me by email if you have any questions or are seeking
   The code repository collects research on data augmentation and contrastive learning for recommendation (<font color="red">700+ papers</font>).
 
 ## Research Papers
+
+### 2027
+
+- Closed-Loop LLM-Guided Optimization of Data Augmentation Operators for Sequential Recommendation  
+  **Yizhou Dang**, Minhan Huang, Haoyu Xu, Lianbo Ma, Guibing Guo, Xingwei Wang, Zhu Sun  
+  *AAAI Conference on Artificial Intelligence (**AAAI**), 2027, in press*
+
+- Growing from Errors: On-Policy Distillation over Student Rankings for Sequential Recommendation  
+  Yuting Liu, **Yizhou Dang**, Jianzhe Zhao, Guibing Guo  
+  *AAAI Conference on Artificial Intelligence (**AAAI**), 2027, in press*
 
 ### 2026
 
@@ -249,6 +261,16 @@ Please feel free to contact me by email if you have any questions or are seeking
   该代码仓库系统整理了推荐系统中的数据增强与对比学习研究（<font color="red">700+ papers</font>）。
 
 ## 研究论文
+
+### 2027
+
+- Closed-Loop LLM-Guided Optimization of Data Augmentation Operators for Sequential Recommendation  
+  **Yizhou Dang**, Minhan Huang, Haoyu Xu, Lianbo Ma, Guibing Guo, Xingwei Wang, Zhu Sun  
+  *AAAI Conference on Artificial Intelligence (**AAAI**), 2027, in press*
+
+- Growing from Errors: On-Policy Distillation over Student Rankings for Sequential Recommendation  
+  Yuting Liu, **Yizhou Dang**, Jianzhe Zhao, Guibing Guo  
+  *AAAI Conference on Artificial Intelligence (**AAAI**), 2027, in press*
 
 ### 2026
 
