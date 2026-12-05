@@ -143,7 +143,7 @@ Please feel free to contact me by email if you have any questions or are seeking
 
 - Closed-Loop LLM-Guided Optimization of Data Augmentation Operators for Sequential Recommendation  
   **Yizhou Dang**, Minhan Huang, Haoyu Xu, Lianbo Ma, Guibing Guo, Xingwei Wang, Zhu Sun  
-  *AAAI Conference on Artificial Intelligence (**AAAI**), 2027, in press*
+  *AAAI Conference on Artificial Intelligence (**AAAI**), 2027, in press* · [Code](https://github.com/KingGugu/CLORec)
 
 - Growing from Errors: On-Policy Distillation over Student Rankings for Sequential Recommendation  
   Yuting Liu, **Yizhou Dang**, Jianzhe Zhao, Guibing Guo  
@@ -266,7 +266,7 @@ Please feel free to contact me by email if you have any questions or are seeking
 
 - Closed-Loop LLM-Guided Optimization of Data Augmentation Operators for Sequential Recommendation  
   **Yizhou Dang**, Minhan Huang, Haoyu Xu, Lianbo Ma, Guibing Guo, Xingwei Wang, Zhu Sun  
-  *AAAI Conference on Artificial Intelligence (**AAAI**), 2027, in press*
+  *AAAI Conference on Artificial Intelligence (**AAAI**), 2027, in press* · [Code](https://github.com/KingGugu/CLORec)
 
 - Growing from Errors: On-Policy Distillation over Student Rankings for Sequential Recommendation  
   Yuting Liu, **Yizhou Dang**, Jianzhe Zhao, Guibing Guo  
