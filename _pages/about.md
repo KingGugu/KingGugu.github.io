@@ -473,11 +473,11 @@ Please feel free to contact me by email if you have any questions or are seeking
 
 # 👨‍🎓 Mentorships
 
-- Yiming Zheng (2025.11-)&nbsp;&nbsp;B.E. from NEU
-- Yifan Wu (2025.02-2026.02)&nbsp;&nbsp;B.E. from NEU; now incoming M.S. at PKU
-- [Zhifu Wei](https://zhifuwei.github.io/) (2024.12-2026.02)&nbsp;&nbsp;B.E. from NEU; now incoming Ph.D. at USTC
-- [Yifeng Su](https://scholar.google.com/citations?user=tJDrGDAAAAAJ) (2024.11-2026.05)&nbsp;&nbsp;M.S. from GUET; now Ph.D. at JLU
-- Minhan Huang (2024.09-)&nbsp;&nbsp;B.E. from NEU; now M.S. at NEU
+- Yiming Zheng (2025.11-)&nbsp;&nbsp;B.E. from Northeastern University
+- Yifan Wu (2025.02-2026.02)&nbsp;&nbsp;B.E. from Northeastern University; now incoming M.S. at Peking University
+- [Zhifu Wei](https://zhifuwei.github.io/) (2024.12-2026.02)&nbsp;&nbsp;B.E. from Northeastern University; now incoming Ph.D. at University of Science and Technology of China
+- [Yifeng Su](https://scholar.google.com/citations?user=tJDrGDAAAAAJ) (2024.11-2026.05)&nbsp;&nbsp;M.S. from Guilin University of Electronic Technology; now Ph.D. at Jilin University
+- Minhan Huang (2024.09-)&nbsp;&nbsp;B.E. from Northeastern University; now M.S. at Northeastern University
 
 </div>
 
