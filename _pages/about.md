@@ -52,6 +52,7 @@ Please feel free to contact me by email if you have any questions or are seeking
 
 <div class="projects-container lang-en" data-lang="en">
 <ul class="projects-box">
+<li>[<em>2026.12</em>] 🏅 I'm honored to be funded by the Young Student Basic Research Program (Doctoral Student), NSFC.</li>
 <li>[<em>2026.12</em>] 🎉 Two papers have been accepted by AAAI 2027.</li>
 <li>[<em>2026.10</em>] 🏅 I'm honored to receive the 2026 National Scholarship for Doctoral Students (Top 1%).</li>
 <li>[<em>2026.08</em>] 🎉 I'm honored to be selected into Academic Peak "01 Class" Special Program of Northeastern University.</li>
@@ -91,6 +92,7 @@ Please feel free to contact me by email if you have any questions or are seeking
 
 <div class="projects-container lang-zh" data-lang="zh">
 <ul class="projects-box">
+<li>[<em>2026.12</em>] 🏅 我很荣幸获得国家自然科学基金青年学生基础研究项目（博士研究生）资助。</li>
 <li>[<em>2026.12</em>] 🎉 两篇论文被 AAAI 2027 接收。</li>
 <li>[<em>2026.10</em>] 🏅 我很荣幸获得2026年研究生国家奖学金（Top 1%）。</li>
 <li>[<em>2026.08</em>] 🎉 我很荣幸入选东北大学学术尖峰“01班”。</li>
@@ -415,6 +417,26 @@ Please feel free to contact me by email if you have any questions or are seeking
 - *2025*&nbsp;&nbsp;中国科协青年科技人才培育工程博士生专项计划
 - *2023*&nbsp;&nbsp;研究生国家奖学金（Top 1%）
 - *2022*&nbsp;&nbsp;AAAI学生奖学金
+
+</div>
+
+<span class='anchor' id='research-grants'></span>
+
+<div class="lang-en" markdown="1">
+
+# 🔬 Research Grants {#research-grants-en}
+
+- *2027.01 - 2028.12*&nbsp;&nbsp;Young Student Basic Research Program (Doctoral Student), NSFC
+- *2026.01 - 2028.12*&nbsp;&nbsp;Research and Innovation Program for Outstanding Students, Northeastern University
+
+</div>
+
+<div class="lang-zh" markdown="1">
+
+# 🔬 科研项目 {#research-grants-zh}
+
+- *2027.01 - 2028.12*&nbsp;&nbsp;国家自然科学基金青年学生基础研究项目（博士研究生）
+- *2026.01 - 2028.12*&nbsp;&nbsp;东北大学优秀学生科研创新项目
 
 </div>
 

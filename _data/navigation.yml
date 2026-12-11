@@ -15,6 +15,9 @@ main_en:
   - title: "Honors and Awards"
     url: "#honors-and-awards"
 
+  - title: "Research Grants"
+    url: "#research-grants"
+
   - title: "Academic Services"
     url: "#service"
 
@@ -36,6 +39,9 @@ main_zh:
 
   - title: "荣誉奖励"
     url: "#honors-and-awards"
+
+  - title: "科研项目"
+    url: "#research-grants"
 
   - title: "学术服务"
     url: "#service"
