@@ -66,7 +66,7 @@ Please feel free to contact me by email if you have any questions or are seeking
 <li>[<em>2026.03</em>] 🎉 One paper is accepted by JOS (Journal of Software, a Chinese journal).</li>
 <li>[<em>2026.02</em>] 🎉 One paper is accepted by TPAMI.</li>
 <li>[<em>2026.01</em>] 🎉 One paper is accepted by WWW 2026.</li>
-<li>[<em>2025.12</em>] 🏅 I'm honored to Granted by the Doctoral Student Program of the Young S&T Talents Cultivation Project, CAST.</li>
+<li>[<em>2025.12</em>] 🏅 I'm honored to be selected for the Doctoral Student Program of the Young S&T Talents Cultivation Project, CAST.</li>
 <li>[<em>2025.06</em>] 🎉 One paper is accepted by MIR.</li>
 <li>[<em>2025.04</em>] 🎉 Two papers are accepted by SIGIR 2025.</li>
 <li>[<em>2025.01</em>] 🎉 Two papers are accepted by DASFAA 2025.</li>
@@ -378,7 +378,7 @@ Please feel free to contact me by email if you have any questions or are seeking
 
 # 📖 Educations
 
-- *2023.09 - 2028.06 (Expected)*, Ph.D. in Software Engineering, Northeastern University, Shenyang, China.
+- *2023.09 - 2029.01 (Expected)*, Ph.D. in Software Engineering, Northeastern University, Shenyang, China.
 - *2019.09 - 2023.06*, Bachelor in Software Engineering, Northeastern University, Shenyang, China.
 
 </div>
@@ -387,7 +387,7 @@ Please feel free to contact me by email if you have any questions or are seeking
 
 # 📖 教育经历
 
-- *2023.09 - 2028.06（预计）*，东北大学软件工程博士，沈阳，中国。
+- *2023.09 - 2029.01（预计）*，东北大学软件工程博士，沈阳，中国。
 - *2019.09 - 2023.06*，东北大学软件工程学士，沈阳，中国。
 
 </div>
