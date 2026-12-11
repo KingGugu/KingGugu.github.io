@@ -55,7 +55,7 @@ Please feel free to contact me by email if you have any questions or are seeking
 <li>[<em>2026.12</em>] 🏅 I'm honored to be funded by the Young Student Basic Research Program (Doctoral Student), NSFC.</li>
 <li>[<em>2026.12</em>] 🎉 Two papers have been accepted by AAAI 2027.</li>
 <li>[<em>2026.10</em>] 🏅 I'm honored to receive the 2026 National Scholarship for Doctoral Students (Top 1%).</li>
-<li>[<em>2026.08</em>] 🎉 I'm honored to be selected for the Academic Peak "01 Class" Special Program of Northeastern University.</li>
+<li>[<em>2026.08</em>] 🏅 I'm honored to be selected for the Academic Peak "01 Class" Special Program of Northeastern University.</li>
 <li>[<em>2026.07</em>] 🎉 Our paper on repeated padding for sequential recommendation has been accepted by TKDE.</li>
 <li>[<em>2026.05</em>] 🎉 Our paper on intent-aware sequential recommendation has been accepted by TOIS.</li>
 <li>[<em>2026.05</em>] 🎉 Our paper on knowledge editing has been accepted by KBS.</li>
@@ -398,7 +398,7 @@ Please feel free to contact me by email if you have any questions or are seeking
 
 # 🏆 Honors and Awards
 
-- *2026*&nbsp;&nbsp;Academic Peak "01 Class" Special Program of Northeastern University
+- *2026*&nbsp;&nbsp;Academic Peak &quot;01 Class&quot; Special Program of Northeastern University
 - *2026*&nbsp;&nbsp;National Scholarship for Doctoral Students (Top 1%)
 - *2026*&nbsp;&nbsp;SIGIR Student Travel Grant
 - *2025*&nbsp;&nbsp;Doctoral Student Program of the Young S&T Talents Cultivation Project, CAST
