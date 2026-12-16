@@ -452,8 +452,8 @@ Please feel free to contact me by email if you have any questions or are seeking
 - Conference Reviewers:
   - KDD 2024, 2026, 2027
   - IJCAI 2025, 2026, 2027
+  - SIGIR 2026, 2027
   - AAAI 2026, 2027
-  - SIGIR 2026
   - WWW 2027
   - ECIR 2027
   - IJCNN 2027
@@ -476,8 +476,8 @@ Please feel free to contact me by email if you have any questions or are seeking
 - 会议审稿人:
   - KDD 2024, 2026, 2027
   - IJCAI 2025, 2026, 2027
+  - SIGIR 2026, 2027
   - AAAI 2026, 2027
-  - SIGIR 2026
   - WWW 2027
   - ECIR 2027
   - IJCNN 2027
