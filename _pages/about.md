@@ -465,7 +465,7 @@ Please feel free to contact me by email if you have any questions or are seeking
   - IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)
   - IEEE Transactions on Knowledge and Data Engineering (TKDE)
   - ACM Transactions on Information Systems (TOIS)
-  - Information Processing and Management
+  - Information Processing and Management (IPM)
   - ACM Transactions on Recommender Systems (TORS)
 
 
@@ -490,7 +490,7 @@ Please feel free to contact me by email if you have any questions or are seeking
   - IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)
   - IEEE Transactions on Knowledge and Data Engineering (TKDE)
   - ACM Transactions on Information Systems (TOIS)
-  - Information Processing and Management
+  - Information Processing and Management (IPM)
   - ACM Transactions on Recommender Systems (TORS)
 
 </div>
