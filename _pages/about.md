@@ -26,7 +26,9 @@ My research interests focus on AI for science (enzyme design) and recommender sy
 
 Please feel free to contact me by email if you have any questions or are seeking collaborations.
 
+{% comment %}
 🔥 <font color="red">Our team is seeking self-motivated students (including remote internships, undergraduates, graduate students, and other candidates) to join research on recommender systems, LLMs, and AI for science, with the goal of publishing high-quality academic papers. If interested, please email me your resume.</font>
+{% endcomment %}
 
 </div>
 
@@ -38,7 +40,9 @@ Please feel free to contact me by email if you have any questions or are seeking
 
 如果你对我的研究感兴趣，或希望开展交流与合作，欢迎通过邮件与我联系。
 
+{% comment %}
 🔥 <font color="red">课题组长期招收对推荐系统、大语言模型和 AI for Science 感兴趣的学生与实习生，包括远程实习生、本科生、研究生及其他合适申请者。如有兴趣，欢迎将个人简历发送至我的邮箱。</font>
+{% endcomment %}
 
 </div>
 
@@ -461,6 +465,7 @@ Please feel free to contact me by email if you have any questions or are seeking
   - IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)
   - IEEE Transactions on Knowledge and Data Engineering (TKDE)
   - ACM Transactions on Information Systems (TOIS)
+  - Information Processing and Management
   - ACM Transactions on Recommender Systems (TORS)
 
 
@@ -485,6 +490,7 @@ Please feel free to contact me by email if you have any questions or are seeking
   - IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)
   - IEEE Transactions on Knowledge and Data Engineering (TKDE)
   - ACM Transactions on Information Systems (TOIS)
+  - Information Processing and Management
   - ACM Transactions on Recommender Systems (TORS)
 
 </div>
