@@ -466,6 +466,7 @@ Please feel free to contact me by email if you have any questions or are seeking
   - IEEE Transactions on Knowledge and Data Engineering (TKDE)
   - ACM Transactions on Information Systems (TOIS)
   - Information Processing and Management (IPM)
+  - Neurocomputing
   - ACM Transactions on Recommender Systems (TORS)
 
 
@@ -491,6 +492,7 @@ Please feel free to contact me by email if you have any questions or are seeking
   - IEEE Transactions on Knowledge and Data Engineering (TKDE)
   - ACM Transactions on Information Systems (TOIS)
   - Information Processing and Management (IPM)
+  - Neurocomputing
   - ACM Transactions on Recommender Systems (TORS)
 
 </div>
